@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configurador 3D de cámaras frigoríficas | Mersisa</title>
+<meta name="description" content="Configure su cámara de refrigeración o congelación en 3D: temperatura, producto, medidas o tarimas, puerta y equipo. Cotización a domicilio sin costo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B365D'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='%23A0E0EF' text-anchor='middle'%3Em%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="no-bar page-cfg">
+<!-- @header configurador -->
+<main id="main">
+  <section class="wrap cfg-head">
+    <p class="eyebrow">Configurador de cámara · estimación indicativa</p>
+    <h1 class="h1 cfg-title">Configure su cámara.<br><span class="dim">La armamos en 3D mientras decide.</span></h1>
+  </section>
+
+  <section class="wrap cfg">
+    <div class="cfg-viewer" id="viewer">
+      <div class="cfg-badges"><span class="badge-dark" id="b-temp"></span><span class="badge-line" id="b-prod"></span></div>
+      <span class="cfg-hint" id="cfg-hint">ARRASTRE PARA GIRAR · PELLIZQUE PARA ACERCAR</span>
+      <div class="cfg-canvas" id="cfg-canvas"></div>
+      <div class="dim-label" id="d-L"></div><div class="dim-label" id="d-W"></div><div class="dim-label" id="d-H"></div>
+      <div class="cfg-stats" id="stats"></div>
+    </div>
+
+    <form class="cfg-panel" id="cfg-form" novalidate>
+      <div class="cfg-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+      <fieldset class="step" data-step="1">
+        <legend><span class="mono">01 · Temperatura</span>¿Qué temperatura necesita mantener?</legend>
+        <div class="seg" role="group" aria-label="Uso">
+          <button type="button" class="opt" data-k="uso" data-v="refri">Refrigeración <small>0 a 10 °C</small></button>
+          <button type="button" class="opt" data-k="uso" data-v="cong">Congelación <small>−18 a −40 °C</small></button>
+        </div>
+        <div class="opts-2" id="temps" role="group" aria-label="Temperatura de operación"></div>
+      </fieldset>
+
+      <fieldset class="step" data-step="2">
+        <legend><span class="mono">02 · Producto</span>¿Qué va a guardar?</legend>
+        <div class="opts-2" role="group" aria-label="Producto">
+          <button type="button" class="opt" data-k="prod" data-v="Cárnicos">Cárnicos</button>
+          <button type="button" class="opt" data-k="prod" data-v="Lácteos y bebidas">Lácteos y bebidas</button>
+          <button type="button" class="opt" data-k="prod" data-v="Frutas y verduras">Frutas y verduras</button>
+          <button type="button" class="opt" data-k="prod" data-v="Farmacéutico">Farmacéutico</button>
+          <button type="button" class="opt" data-k="prod" data-v="Flores">Flores</button>
+          <button type="button" class="opt" data-k="prod" data-v="Congelados">Congelados</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="3">
+        <legend><span class="mono">03 · Tamaño</span>¿De qué tamaño la necesita?</legend>
+        <div class="seg" role="group" aria-label="Modo">
+          <button type="button" class="opt" data-k="mode" data-v="medidas">Por medidas</button>
+          <button type="button" class="opt" data-k="mode" data-v="tarimas">Por tarimas</button>
+        </div>
+        <div class="sliders" data-show="medidas">
+          <label>Largo <output id="o-L"></output><input type="range" id="r-L" min="2" max="14" step="0.5"></label>
+          <label>Ancho <output id="o-W"></output><input type="range" id="r-W" min="2" max="8" step="0.5"></label>
+        </div>
+        <div class="sliders" data-show="tarimas">
+          <label>Tarimas a piso <output id="o-tar"></output><input type="range" id="r-tar" min="4" max="40" step="2"></label>
+          <p class="small">Calculamos largo y ancho con tarima de 1.0 × 1.2 m y pasillo central.</p>
+        </div>
+        <div class="sliders">
+          <label>Alto <output id="o-H"></output><input type="range" id="r-H" min="2.4" max="4.5" step="0.1"></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="4">
+        <legend><span class="mono">04 · Puerta</span>¿Cómo entra y sale el producto?</legend>
+        <div class="opts-1" role="group" aria-label="Puerta">
+          <button type="button" class="opt" data-k="door" data-v="abatible">Abatible <small>POCO ESPACIO LIBRE</small></button>
+          <button type="button" class="opt" data-k="door" data-v="corrediza">Corrediza <small>MONTACARGAS · ALTO TRÁFICO</small></button>
+          <button type="button" class="opt" data-k="curt" data-v="toggle">Agregar cortina hawaiana <small id="curt-txt">OPCIONAL</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="5">
+        <legend><span class="mono">05 · Equipo</span>¿Dónde va la unidad condensadora?</legend>
+        <div class="opts-1" role="group" aria-label="Unidad condensadora">
+          <button type="button" class="opt" data-k="unit" data-v="techo">En techo <small>SOBRE LA CÁMARA</small></button>
+          <button type="button" class="opt" data-k="unit" data-v="muro">En muro <small>LATERAL</small></button>
+          <button type="button" class="opt" data-k="unit" data-v="remoto">Remota <small>FUERA DEL ÁREA</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="6" id="cotizar">
+        <legend><span class="mono">06 · Cotizar esta cámara</span>Su configuración viaja completa.</legend>
+        <ul class="summary" id="summary"></ul>
+        <div class="fields" id="fields">
+          <label>Nombre<input name="nombre" autocomplete="name" required></label>
+          <label>Empresa<input name="empresa" autocomplete="organization"></label>
+          <label>Teléfono<input name="tel" type="tel" autocomplete="tel" required></label>
+          <label>Correo<input name="email" type="email" autocomplete="email"></label>
+          <label>Ciudad o código postal<input name="cp" autocomplete="postal-code"></label>
+        </div>
+        <p class="form-error" id="form-error" role="alert" hidden>Escriba su nombre y teléfono para que podamos agendar la visita.</p>
+        <div class="btns" id="send-btns">
+          <button type="submit" class="btn btn-dark">Solicitar visita sin costo →</button>
+          <a class="btn btn-line" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+        </div>
+        <div class="sent" id="sent" hidden tabindex="-1">
+          <p class="mono">SOLICITUD LISTA</p>
+          <p class="h3">Se abrió su correo con la configuración. Envíelo y un asesor le llamará para agendar la visita sin costo.</p>
+          <p class="body">Lun–Vie 9:00–18:00 · Sáb 9:00–15:00</p>
+        </div>
+        <p class="small">Estimación indicativa. El espesor de panel, el equipo y la capacidad final los define un asesor de Mersisa en la visita.</p>
+      </fieldset>
+
+      <div class="wizard-nav">
+        <button type="button" class="btn btn-line" id="w-back">Atrás</button>
+        <button type="button" class="btn btn-dark" id="w-next">Siguiente →</button>
+      </div>
+    </form>
+  </section>
+</main>
+<!-- @footer -->
+<script type="module" src="/src/js/configurador.js"></script>
+</body>
+</html>

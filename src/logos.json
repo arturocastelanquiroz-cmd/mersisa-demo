@@ -1,0 +1,240 @@
+[
+ {
+  "name": "Banco de México",
+  "file": "banco-de-mexico.png",
+  "w": 275,
+  "h": 134,
+  "ratio": 2.05
+ },
+ {
+  "name": "Pan Ajeno",
+  "file": "pan-ajeno.png",
+  "w": 244,
+  "h": 65,
+  "ratio": 3.75
+ },
+ {
+  "name": "UAM",
+  "file": "uam.png",
+  "w": 233,
+  "h": 140,
+  "ratio": 1.66
+ },
+ {
+  "name": "El Colegio de México",
+  "file": "el-colegio-de-mexico.png",
+  "w": 360,
+  "h": 110,
+  "ratio": 3.27
+ },
+ {
+  "name": "Eli Lilly",
+  "file": "eli-lilly.png",
+  "w": 256,
+  "h": 140,
+  "ratio": 1.83
+ },
+ {
+  "name": "Nadro",
+  "file": "nadro.png",
+  "w": 263,
+  "h": 97,
+  "ratio": 2.71
+ },
+ {
+  "name": "Secretaría de Marina",
+  "file": "secretaria-de-marina.png",
+  "w": 360,
+  "h": 109,
+  "ratio": 3.3
+ },
+ {
+  "name": "Yakult",
+  "file": "yakult.png",
+  "w": 360,
+  "h": 69,
+  "ratio": 5.22
+ },
+ {
+  "name": "Zorro Abarrotero",
+  "file": "zorro-abarrotero.png",
+  "w": 194,
+  "h": 140,
+  "ratio": 1.39
+ },
+ {
+  "name": "SEDENA",
+  "file": "sedena.png",
+  "w": 360,
+  "h": 135,
+  "ratio": 2.67
+ },
+ {
+  "name": "Alsea",
+  "file": "alsea.png",
+  "w": 329,
+  "h": 140,
+  "ratio": 2.35
+ },
+ {
+  "name": "Burger King",
+  "file": "burger-king.png",
+  "w": 138,
+  "h": 140,
+  "ratio": 0.99
+ },
+ {
+  "name": "Coca-Cola",
+  "file": "coca-cola.png",
+  "w": 360,
+  "h": 118,
+  "ratio": 3.05
+ },
+ {
+  "name": "Danone",
+  "file": "danone.png",
+  "w": 360,
+  "h": 114,
+  "ratio": 3.16
+ },
+ {
+  "name": "Genomma Lab",
+  "file": "genomma-lab.png",
+  "w": 165,
+  "h": 140,
+  "ratio": 1.18
+ },
+ {
+  "name": "Fandeli",
+  "file": "fandeli.png",
+  "w": 360,
+  "h": 138,
+  "ratio": 2.61
+ },
+ {
+  "name": "Fórmula 1",
+  "file": "formula-1.png",
+  "w": 302,
+  "h": 140,
+  "ratio": 2.16
+ },
+ {
+  "name": "Fórmula E",
+  "file": "formula-e.png",
+  "w": 207,
+  "h": 140,
+  "ratio": 1.48
+ },
+ {
+  "name": "Holland",
+  "file": "holland.png",
+  "w": 275,
+  "h": 72,
+  "ratio": 3.82
+ },
+ {
+  "name": "Mérieux",
+  "file": "merieux.png",
+  "w": 335,
+  "h": 140,
+  "ratio": 2.39
+ },
+ {
+  "name": "NASCAR",
+  "file": "nascar.png",
+  "w": 360,
+  "h": 59,
+  "ratio": 6.1
+ },
+ {
+  "name": "Octapharma",
+  "file": "octapharma.png",
+  "w": 360,
+  "h": 57,
+  "ratio": 6.32
+ },
+ {
+  "name": "Olfam",
+  "file": "olfam.png",
+  "w": 360,
+  "h": 116,
+  "ratio": 3.1
+ },
+ {
+  "name": "Pollo Feliz",
+  "file": "pollo-feliz.png",
+  "w": 140,
+  "h": 140,
+  "ratio": 1.0
+ },
+ {
+  "name": "The Reserve",
+  "file": "the-reserve.png",
+  "w": 360,
+  "h": 83,
+  "ratio": 4.34
+ },
+ {
+  "name": "TMM",
+  "file": "tmm.png",
+  "w": 266,
+  "h": 140,
+  "ratio": 1.9
+ },
+ {
+  "name": "UNAM",
+  "file": "unam.png",
+  "w": 125,
+  "h": 140,
+  "ratio": 0.89
+ },
+ {
+  "name": "OCESA",
+  "file": "ocesa.png",
+  "w": 150,
+  "h": 32,
+  "ratio": 4.69
+ },
+ {
+  "name": "Pasteko",
+  "file": "pasteko.png",
+  "w": 360,
+  "h": 128,
+  "ratio": 2.81
+ },
+ {
+  "name": "Sanborns",
+  "file": "sanborns.png",
+  "w": 293,
+  "h": 140,
+  "ratio": 2.09
+ },
+ {
+  "name": "Santa Clara",
+  "file": "santa-clara.png",
+  "w": 126,
+  "h": 140,
+  "ratio": 0.9
+ },
+ {
+  "name": "Soriana",
+  "file": "soriana.png",
+  "w": 360,
+  "h": 86,
+  "ratio": 4.19
+ },
+ {
+  "name": "Toks",
+  "file": "toks.png",
+  "w": 145,
+  "h": 140,
+  "ratio": 1.04
+ },
+ {
+  "name": "Tutsi Pop",
+  "file": "tutsi-pop.png",
+  "w": 132,
+  "h": 129,
+  "ratio": 1.02
+ }
+]

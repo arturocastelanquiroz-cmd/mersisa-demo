@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo se construye una cámara frigorífica, pieza por pieza | Mersisa</title>
+<meta name="description" content="Explore en 3D las seis piezas de una cámara frigorífica Mersisa: panel de poliuretano inyectado, puerta sanitaria, cortina hawaiana, evaporador, unidad condensadora y piso aislado.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B365D'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='%23A0E0EF' text-anchor='middle'%3Em%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="page-cam">
+<!-- @header camara -->
+<main id="main">
+  <section class="wrap cam-head">
+    <p class="eyebrow">Anatomía de una cámara</p>
+    <h1 class="h1 cfg-title">Seis piezas sostienen la temperatura.<br><span class="dim">Ábrala capa por capa.</span></h1>
+  </section>
+  <section class="wrap cam">
+    <div class="cam-viewer">
+      <span class="tag cam-n" id="cam-n">01</span>
+      <span class="cfg-hint">ARRASTRE PARA GIRAR · TOQUE UNA PIEZA</span>
+      <div class="cam-canvas" id="cam-canvas"></div>
+      <div id="hotspots"></div>
+      <div class="cam-explode">
+        <label for="explode">Armada</label>
+        <input type="range" id="explode" min="0" max="1" step="0.01" value="1">
+        <label for="explode">Explotada</label>
+      </div>
+    </div>
+    <div class="cam-side">
+      <div class="cam-chips" role="group" aria-label="Elegir pieza" id="cam-chips"></div>
+      <div class="cam-list" id="cam-list"></div>
+      <div class="cam-card" id="cam-card" aria-live="polite"></div>
+      <div class="cam-nav">
+        <button class="btn btn-line" type="button" id="p-prev" aria-label="Pieza anterior">←</button>
+        <button class="btn btn-line" type="button" id="p-next">Siguiente</button>
+        <a class="btn btn-dark" href="/configurador">Configurar la mía</a>
+      </div>
+      <div class="cam-ar">
+        <p class="mono">PRÓXIMAMENTE</p>
+        <p class="body">Véala a escala en su bodega con realidad aumentada desde el celular.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @footer -->
+<script type="module" src="/src/js/camara.js"></script>
+</body>
+</html>
